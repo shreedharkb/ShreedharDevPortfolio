@@ -2,7 +2,7 @@
 
 Personal portfolio for Shreedhar K B, built as a simple terminal-inspired static site.
 
-Live preview: https://shreedharkb.dev/
+Live preview: https://shreedhar.vercel.app/
 
 All content lives in `data.js` — edit that file and nothing else.
 
