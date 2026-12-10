@@ -966,7 +966,7 @@ function initializeTechText() {
 
 function renderHero() {
     const { basic } = portfolioData;
-    document.title = `${basic.name} | ${basic.role}`;
+    document.title = basic.name;
 
     const title = qs("#hero-title");
     title.textContent = basic.name;
@@ -1159,7 +1159,11 @@ function renderLeadership() {
             el("h3", "", `${entry.organization} - ${entry.role}`),
             el("p", "summary", entry.summary)
         );
-        card.append(logoImage(entry.logo), body);
+        if (entry.logo) {
+            card.append(logoImage(entry.logo), body);
+        } else {
+            card.append(body);
+        }
         leadershipList.append(card);
     });
 }

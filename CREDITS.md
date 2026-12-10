@@ -11,5 +11,6 @@ The IIIT Dharwad logo is the institute's own dark-background mark, served by
 [iiitdwd.ac.in](https://iiitdwd.ac.in/). The IEEE wordmark is the official logo
 from [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:IEEE_logo.svg),
 recoloured white for this theme. Both are used only to identify the institutions
-Shreedhar belongs to and remain their owners' property. Skill and stack badge
+Shreedhar belongs to and remain their owners' property. The Sanchar Mitra emblem
+is a custom monochrome vector icon created for this site, and skill/stack badge
 icons come from [Simple Icons](https://simpleicons.org/) (CC0).
