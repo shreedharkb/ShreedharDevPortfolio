@@ -9,12 +9,12 @@ All portfolio content lives in `data.js`.
 ## Sections
 
 - Hero & About (`/ about me`)
-- Interactive Portfolio Assistant (`ai://shreedhar-bot`)
-- Background (`IIIT Dharwad`, `IEEE Student Branch`, `Sanchar Mitra · DoT`)
-- Resume Projects (`LexFind`, `Speechify`, `FinOS` — with side-by-side preview panels)
-- More Engineering Builds (`FactoryLoop`, `TerraTrust`, `AtlasAI`)
-- Technical Arsenal (interactive skills & CS fundamentals accordion)
-- Contact Footer
+- Interactive Portfolio Assistant (`ai://shreedhar-bot`) & Snake Game Mode
+- Education (`IIIT Dharwad`, `B.Tech in CSE`)
+- Projects (`LexFind`, `Speechify`, `FinOS`)
+- Side Builds (`FactoryLoop`, `TerraTrust`, `AtlasAI`)
+- Technical Arsenal (`Languages`, `Databases`, `Backend & Systems`, `AI & ML`)
+- Contact & Footer (`/ contact` + `resume.html` PDF viewer)
 
 ## Local Preview
 
