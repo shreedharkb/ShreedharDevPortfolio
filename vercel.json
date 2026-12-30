@@ -1,0 +1,13 @@
+{
+  "headers": [
+    {
+      "source": "/resume/Shreedhar_Resume.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Shreedhar_Resume.pdf\""
+        }
+      ]
+    }
+  ]
+}

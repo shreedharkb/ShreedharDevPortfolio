@@ -4,12 +4,15 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Shreedhar K B - Final-year B.Tech CSE student at IIIT Dharwad, building full-stack and applied AI systems.">
-    <meta name="theme-color" content="#050806">
+    <meta name="theme-color" content="#FAFAFA">
     <title>Shreedhar K B</title>
-    <link rel="icon" href="favicon.ico" sizes="48x48">
-    <link rel="icon" type="image/svg+xml" href="favicon.svg">
-    <link rel="icon" type="image/png" sizes="192x192" href="images/favicon-192.png">
-    <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg?v=2">
+    <link rel="icon" href="favicon.ico?v=2" sizes="48x48">
+    <link rel="icon" type="image/png" sizes="192x192" href="images/favicon-192.png?v=2">
+    <link rel="apple-touch-icon" href="images/apple-touch-icon.png?v=2">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
     <meta property="og:type" content="profile">
     <meta property="og:site_name" content="Shreedhar K B">
     <meta property="og:title" content="Shreedhar K B">
@@ -29,7 +32,7 @@
         "@context": "https://schema.org",
         "@type": "Person",
         "name": "Shreedhar K B",
-        "jobTitle": "Full-stack & Applied AI",
+        "jobTitle": "AI Application Developer",
         "url": "https://shreedhar.vercel.app/",
         "image": "https://shreedhar.vercel.app/images/profile_photo/me.jpeg",
         "email": "mailto:shreedharkb4@gmail.com",
@@ -53,143 +56,316 @@
 <body>
     <a class="skip-link" href="#main">Skip to content</a>
 
-    <header class="site-header">
-        <div class="pill-nav" id="pill-nav">
-            <a class="brand-mark" href="#home" aria-label="Shreedhar K B home">
-                <svg viewBox="0 0 64 64" width="28" height="28" fill="none" aria-hidden="true">
-                    <defs>
-                        <linearGradient id="brand-chevron" x1="42" y1="16" x2="51" y2="48" gradientUnits="userSpaceOnUse">
-                            <stop offset="0%" stop-color="#4dff88"/>
-                            <stop offset="100%" stop-color="#00d7ff"/>
-                        </linearGradient>
-                    </defs>
-                    <polygon points="45.4,16 52.2,16 42.6,32 52.2,48 45.4,48 36.2,32" fill="url(#brand-chevron)"/>
-                    <rect x="33.5" y="16" width="5.4" height="32" rx="1.2" fill="#f2fcf6"/>
-                    <path d="M28.5 17.2V20.2Q28.5 21.4 27.3 21.4H18.8Q17.4 21.4 17.4 22.8V27.9Q17.4 29.3 18.8 29.3H23.9Q28.5 29.3 28.5 33.9V43.4Q28.5 48 23.9 48H13.2Q12 48 12 46.8V43.8Q12 42.6 13.2 42.6H21.7Q23.1 42.6 23.1 41.2V36.1Q23.1 34.7 21.7 34.7H16.6Q12 34.7 12 30.1V20.6Q12 16 16.6 16H27.3Q28.5 16 28.5 17.2Z" fill="#f2fcf6"/>
-                </svg>
-            </a>
-            <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
-                <span class="nav-dot" aria-hidden="true"></span>
-                <a href="#experience">Experience</a>
+    <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+        <div class="nav-inner">
+            <div class="nav-left">
+                <a class="nav-brand" href="#home" aria-label="Shreedhar K B home">
+                    <span class="nav-monogram" aria-hidden="true">S</span>
+                    <span class="nav-brand-text" id="nav-brand-text">Shreedhar.</span>
+                </a>
+                <button type="button" class="game-pill" id="game-toggle" aria-pressed="false">
+                    <span class="game-dot" id="game-dot" aria-hidden="true"></span>
+                    <span id="game-label">Game Mode: OFF</span>
+                </button>
+            </div>
+
+            <div class="nav-links" id="nav-links">
+                <span class="game-score-pill" id="game-score-desktop" hidden>0/5</span>
+                <a href="#experience">Education</a>
                 <a href="#projects">Projects</a>
-                <a href="#hackathons">Hackathons</a>
                 <a href="#skills">Skills</a>
-                <a href="#education">Education</a>
-                <a href="#leadership">Leadership</a>
                 <a href="#contact">Contact</a>
-            </nav>
-            <a class="nav-action" id="nav-resume" hidden target="_blank" rel="noopener noreferrer">Resume</a>
-            <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-panel" aria-label="Open section menu">
-                <span class="nav-burger" aria-hidden="true"><span></span><span></span></span>
-            </button>
-            <div class="nav-panel" id="nav-panel"></div>
+            </div>
+
+            <div class="nav-mobile-controls">
+                <span class="game-score-pill" id="game-score-mobile" hidden>0/5</span>
+                <button type="button" class="mobile-menu-btn" id="mobile-menu-open" aria-label="Open mobile menu" aria-expanded="false" aria-controls="mobile-drawer">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                        <path d="M4 6h16M4 12h16M4 18h16"/>
+                    </svg>
+                </button>
+            </div>
         </div>
-    </header>
+    </nav>
+
+    <div class="drawer-root" id="mobile-drawer" aria-hidden="true">
+        <div class="drawer-backdrop" id="drawer-backdrop"></div>
+        <aside class="drawer-panel" aria-label="Mobile menu">
+            <div>
+                <div class="drawer-header">
+                    <div class="drawer-brand">
+                        <span class="nav-monogram small" aria-hidden="true">S</span>
+                        <span class="drawer-brand-name" id="drawer-brand-text">Shreedhar.</span>
+                    </div>
+                    <button type="button" class="drawer-close" id="mobile-menu-close" aria-label="Close menu">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                            <path d="M18 6 6 18M6 6l12 12"/>
+                        </svg>
+                    </button>
+                </div>
+                <div class="drawer-links">
+                    <a href="#experience" class="drawer-link">Education</a>
+                    <a href="#projects" class="drawer-link">Projects</a>
+                    <a href="#skills" class="drawer-link">Skills</a>
+                    <a href="#contact" class="drawer-link">Contact</a>
+                </div>
+            </div>
+            <div class="drawer-footer">
+                <p id="drawer-copyright"></p>
+            </div>
+        </aside>
+    </div>
 
     <main id="main">
-        <section class="hero" id="home" aria-labelledby="hero-title">
-            <div class="terminal-panel">
-                <div class="terminal-topbar" aria-hidden="true">
-                    <span></span>
-                    <span></span>
-                    <span></span>
-                    <p>shreedhar@devfolio:~</p>
-                </div>
-                <div class="terminal-body hero-terminal">
-                    <div class="hero-copy-block">
-                        <p class="command">$ whoami</p>
-                        <h1 id="hero-title"></h1>
-                        <p class="role-line" id="hero-role"></p>
-                        <p class="hero-copy" id="hero-intro"></p>
-                        <div class="terminal-meta">
-                            <span id="hero-location"></span>
+        <div class="light-canvas">
+            <div class="orbit-backdrop" aria-hidden="true">
+                <div class="orbit-ring orbit-1"></div>
+                <div class="orbit-ring orbit-2"></div>
+                <div class="orbit-ring orbit-3"></div>
+            </div>
+
+            <header class="hero-section" id="home">
+                <div class="ambient-blob blob-violet" aria-hidden="true"></div>
+                <div class="ambient-blob blob-peach" aria-hidden="true"></div>
+                <div class="ambient-blob blob-cyan" aria-hidden="true"></div>
+
+                <div class="container-xl hero-inner">
+                    <div class="hero-center">
+                        <h1 class="hero-title">
+                            <span>Hey,&nbsp;</span><span class="hero-name" id="hero-first-name">Shreedhar</span><span>&nbsp;here</span><span class="hero-cursor" id="hero-cursor" aria-hidden="true"></span>
+                        </h1>
+                        <p class="hero-subtitle" id="hero-tagline"></p>
+                        <div class="hero-actions">
+                            <a class="btn btn-primary" id="hero-email-btn">
+                                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+                                </svg>
+                                <span>Say Hi</span>
+                            </a>
+                            <a class="btn btn-ghost" id="hero-github-btn" target="_blank" rel="noopener noreferrer">
+                                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/>
+                                </svg>
+                                <span>GitHub</span>
+                            </a>
+                            <a class="btn btn-secondary" id="hero-resume-btn" target="_blank" rel="noopener noreferrer">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M16 13H8"/><path d="M16 17H8"/>
+                                </svg>
+                                <span>Resume</span>
+                            </a>
                         </div>
                     </div>
-                    <figure class="hero-photo-frame">
-                        <img id="hero-photo" src="" alt="">
-                    </figure>
+
+                    <section class="about-card" id="about" aria-labelledby="about-heading">
+                        <div class="about-copy">
+                            <div class="eyebrow-row">
+                                <span class="eyebrow-mono" id="about-eyebrow">/ about me</span>
+                                <div class="eyebrow-line"></div>
+                            </div>
+                            <h2 class="about-heading" id="about-heading"></h2>
+                            <p class="about-summary" id="about-summary"></p>
+                            <div class="about-tech-block">
+                                <p class="about-tech-label">Technologies I work with</p>
+                                <div class="about-tech-grid" id="about-tech-grid"></div>
+                            </div>
+                            <p class="about-quote" id="about-quote"></p>
+                        </div>
+                        <div class="about-photo-col">
+                            <div class="about-photo-wrap">
+                                <div class="photo-glow" aria-hidden="true"></div>
+                                <figure class="photo-frame">
+                                    <img id="about-photo" src="" alt="">
+                                </figure>
+                            </div>
+                        </div>
+                    </section>
+
+                    <section class="assistant-band" id="assistant" aria-labelledby="assistant-heading">
+                        <div class="assistant-info">
+                            <p class="eyebrow-mono">/ AI Chatbot</p>
+                            <h2 class="assistant-heading" id="assistant-heading">Chat with<br><span class="assistant-accent">Me</span></h2>
+                            <p class="assistant-desc">Ask me anything about my work, projects, or skills.</p>
+                            <div class="online-status">
+                                <span class="status-dot" aria-hidden="true"></span>
+                                <span>Online</span>
+                            </div>
+                        </div>
+                        <div class="assistant-terminal-col">
+                            <div class="chat-window">
+                                <div class="chat-header">
+                                    <div class="mac-dots" aria-hidden="true">
+                                        <span class="dot-red"></span>
+                                        <span class="dot-yellow"></span>
+                                        <span class="dot-green"></span>
+                                    </div>
+                                    <div class="chat-url">
+                                        <span class="url-proto">ai://</span><span>shreedhar-bot</span>
+                                    </div>
+                                    <div class="chat-counter" id="chat-counter">0/10</div>
+                                </div>
+                                <div class="chat-messages custom-scrollbar" id="chat-messages" aria-live="polite"></div>
+                                <form class="chat-input-bar" id="chat-form">
+                                    <input type="text" id="chat-input" placeholder="Ask me anything..." autocomplete="off">
+                                    <button type="submit" id="chat-send" aria-label="Send message">
+                                        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                            <path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z"/><path d="m21.854 2.147-10.94 10.939"/>
+                                        </svg>
+                                    </button>
+                                </form>
+                            </div>
+                        </div>
+                    </section>
                 </div>
+            </header>
+
+            <section class="background-section" id="experience" aria-labelledby="background-heading">
+                <div class="container-md">
+                    <div class="section-head-line">
+                        <h2 class="section-serif-title" id="background-heading">
+                            <span class="slash-accent">/</span> education
+                        </h2>
+                        <div class="section-rule"></div>
+                    </div>
+
+                    <div class="edu-showcase" id="edu-showcase"></div>
+                </div>
+            </section>
+        </div>
+
+        <section class="cosmos-section" id="projects" aria-labelledby="projects-heading">
+            <div class="stardust-layer" aria-hidden="true"></div>
+            <div class="nebula nebula-indigo" aria-hidden="true"></div>
+            <div class="nebula nebula-blue" aria-hidden="true"></div>
+
+            <div class="container-lg relative-z">
+                <div class="cosmos-header">
+                    <div>
+                        <h2 class="cosmos-title" id="projects-heading">
+                            Projects <span class="gradient-blue">I Have Worked On</span>
+                        </h2>
+                        <p class="cosmos-subtitle">Check github for more cool exciting projects</p>
+                    </div>
+                    <a class="btn btn-outline-dark" id="projects-github-btn" target="_blank" rel="noopener noreferrer">
+                        <span>GitHub</span>
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+                        </svg>
+                    </a>
+                </div>
+
+                <div class="resume-projects-list" id="resume-projects-list"></div>
             </div>
         </section>
 
-        <section class="section" id="experience">
-            <div class="section-title">
-                <p class="command">$ ls experience/</p>
-                <h2>Experience</h2>
+        <section class="cosmos-section cosmos-secondary" id="more-builds" aria-labelledby="more-builds-heading">
+            <div class="stardust-layer subtle" aria-hidden="true"></div>
+            <div class="nebula nebula-purple" aria-hidden="true"></div>
+            <div class="nebula nebula-emerald" aria-hidden="true"></div>
+
+            <div class="container-lg relative-z">
+                <div class="more-builds-head">
+                    <div class="eyebrow-row dark">
+                        <span class="eyebrow-mono purple">/ more builds</span>
+                        <div class="eyebrow-line purple"></div>
+                    </div>
+                    <h2 class="cosmos-title" id="more-builds-heading">
+                        Side <span class="gradient-purple">Builds</span>
+                    </h2>
+                    <p class="cosmos-subtitle">Weekend experiments turning raw curiosity into working software.</p>
+                </div>
+
+                <div class="more-projects-grid" id="more-projects-grid"></div>
             </div>
-            <div class="timeline" id="experience-list"></div>
         </section>
 
-        <section class="section" id="projects">
-            <div class="section-title">
-                <p class="command">$ ls projects/</p>
-                <h2>Projects</h2>
-            </div>
-            <div class="project-grid" id="project-grid"></div>
-            <div class="archive-panel">
-                <button class="archive-toggle" id="archive-toggle" type="button" aria-expanded="false" aria-controls="archive-grid">
-                    show archived builds
-                </button>
-                <div class="archive-grid" id="archive-grid" hidden></div>
+        <section class="arsenal-section" id="skills" aria-labelledby="skills-heading">
+            <div class="container-md">
+                <div class="arsenal-header">
+                    <h2 class="arsenal-title" id="skills-heading">Technical Arsenal</h2>
+                    <p class="arsenal-subtitle">The tools and frameworks I use to build intelligent systems.</p>
+                </div>
+                <div class="skills-grid" id="skills-grid"></div>
             </div>
         </section>
 
-        <section class="section" id="hackathons">
-            <div class="section-title">
-                <p class="command">$ cat hackathon-wins.md</p>
-                <h2>Hackathon Wins</h2>
-            </div>
-            <div class="achievement-grid" id="achievement-grid"></div>
-        </section>
+        <section class="contact-section" id="contact" aria-labelledby="contact-heading">
+            <div class="container-md">
+                <div class="section-head-line">
+                    <h2 class="section-serif-title" id="contact-heading">
+                        <span class="slash-accent">/</span> contact
+                    </h2>
+                    <div class="section-rule"></div>
+                </div>
+                <p class="contact-pitch" id="contact-pitch"></p>
 
-        <section class="section" id="skills">
-            <div class="section-title">
-                <p class="command">$ printenv SKILLS</p>
-                <h2>Skills</h2>
-            </div>
-            <div class="skill-board" id="skill-board"></div>
-        </section>
+                <div class="contact-grid">
+                    <div class="contact-card">
+                        <p class="contact-card-label">Social Links</p>
+                        <div class="contact-links-list" id="contact-links"></div>
+                    </div>
 
-        <section class="section" id="education">
-            <div class="section-title">
-                <p class="command">$ cat education.txt</p>
-                <h2>Education</h2>
-            </div>
-            <div class="education-list" id="education-list"></div>
-        </section>
-
-        <section class="section" id="leadership">
-            <div class="section-title">
-                <p class="command">$ cat leadership.txt</p>
-                <h2>Leadership</h2>
-            </div>
-            <div class="leadership-list" id="leadership-list"></div>
-        </section>
-
-        <section class="section" id="contact">
-            <div class="section-title">
-                <p class="command">$ ./contact</p>
-                <h2>Contact</h2>
-            </div>
-            <div class="contact-card">
-                <p id="contact-pitch"></p>
-                <div class="social-links" id="social-links"></div>
+                    <div class="contact-card">
+                        <p class="contact-card-label">Reach Me Out</p>
+                        <form class="contact-form" id="contact-form">
+                            <label class="contact-field">
+                                <span>Name</span>
+                                <input type="text" id="contact-name" name="name" placeholder="Your name" required>
+                            </label>
+                            <label class="contact-field">
+                                <span>Email</span>
+                                <input type="email" id="contact-email-input" name="email" placeholder="your.email@example.com" required>
+                            </label>
+                            <label class="contact-field">
+                                <span>Message</span>
+                                <textarea id="contact-message" name="message" rows="4" placeholder="Your message here..." required></textarea>
+                            </label>
+                            <div class="contact-form-actions">
+                                <button type="submit" class="contact-submit-btn">Send Message</button>
+                                <span class="contact-status" id="contact-status" role="status" aria-live="polite"></span>
+                            </div>
+                        </form>
+                    </div>
+                </div>
             </div>
         </section>
     </main>
 
-    <footer class="site-footer">
-        <p id="footer-copy"></p>
+    <footer class="site-footer" id="footer">
+        <div class="footer-glow" aria-hidden="true"></div>
+        <div class="container-md relative-z">
+            <div class="footer-top">
+                <div class="footer-brand-col">
+                    <div class="footer-id-row">
+                        <span class="footer-name" id="footer-name">Shreedhar K B</span>
+                        <a class="footer-email-inline" id="footer-email">
+                            <span id="footer-email-text">shreedharkb4@gmail.com</span>
+                        </a>
+                    </div>
+                    <p class="footer-role" id="footer-role"></p>
+                </div>
+                <div class="footer-connect-col">
+                    <span class="footer-connect-label">Connect</span>
+                    <div class="footer-socials" id="footer-socials"></div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p id="footer-copy"></p>
+            </div>
+        </div>
     </footer>
 
-    <dialog class="image-dialog" id="image-dialog" aria-label="Project preview">
-        <button class="dialog-close" type="button" id="dialog-close" aria-label="Close preview">Close</button>
-        <img id="dialog-image" alt="">
-        <p id="dialog-caption"></p>
-    </dialog>
-
-    <div class="cursor-ring-wrap" aria-hidden="true"><span class="cursor-ring"></span></div>
-    <div class="cursor-dot-wrap" aria-hidden="true"><span class="cursor-dot"></span></div>
+    <canvas class="game-canvas" id="game-canvas" hidden></canvas>
+    <div class="game-modal-root" id="game-modal" hidden>
+        <div class="game-modal-card">
+            <h3 id="game-modal-title"></h3>
+            <p id="game-modal-desc"></p>
+            <button type="button" class="btn btn-primary full-width" id="game-restart">Restart</button>
+        </div>
+    </div>
+    <div class="mobile-toast" id="mobile-toast" hidden>
+        <span>Game Mode is only available on Laptop or PC</span>
+    </div>
 
     <script type="module" src="script.js"></script>
 </body>

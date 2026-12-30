@@ -1,24 +1,25 @@
 # Shreedhar Devfolio
 
-Personal portfolio for Shreedhar K B, built as a simple terminal-inspired static site.
+Personal portfolio for Shreedhar K B, built as a zero-build static site (`index.html`, `styles.css`, `script.js`, `data.js`).
 
-Live preview: https://shreedhar.vercel.app/
+Live site: https://shreedhar.vercel.app/
 
-All content lives in `data.js` — edit that file and nothing else.
+All portfolio content lives in `data.js`.
 
 ## Sections
 
-- Profile
-- Projects
-- Skills
-- Education
-- Leadership
-- Contact
+- Hero & About (`/ about me`)
+- Interactive Portfolio Assistant (`ai://shreedhar-bot`)
+- Background (`IIIT Dharwad`, `IEEE Student Branch`, `Sanchar Mitra · DoT`)
+- Resume Projects (`LexFind`, `Speechify`, `FinOS` — with side-by-side preview panels)
+- More Engineering Builds (`FactoryLoop`, `TerraTrust`, `AtlasAI`)
+- Technical Arsenal (interactive skills & CS fundamentals accordion)
+- Contact Footer
 
 ## Local Preview
 
 ```bash
-python3 -m http.server 4173 --bind 127.0.0.1
+node serve.mjs
 ```
 
 Open:
@@ -29,4 +30,4 @@ http://127.0.0.1:4173/
 
 ## Credits
 
-Layout adapted from [SuhasDevfolio](https://github.com/suhass434/SuhasDevfolio). See [CREDITS.md](CREDITS.md).
+See [CREDITS.md](CREDITS.md).

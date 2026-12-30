@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#18181b">
+    <title>Shreedhar K B</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg?v=2">
+    <link rel="icon" href="favicon.ico?v=2" sizes="48x48">
+    <link rel="icon" type="image/png" sizes="192x192" href="images/favicon-192.png?v=2">
+    <link rel="apple-touch-icon" href="images/apple-touch-icon.png?v=2">
+    <style>
+        html, body {
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            height: 100%;
+            background: #18181b;
+            color: #e4e4e7;
+            font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+            overflow: hidden;
+        }
+        .pdf-viewer {
+            width: 100%;
+            height: 100%;
+            display: block;
+            border: 0;
+        }
+        .pdf-fallback {
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 14px;
+            padding: 24px;
+            text-align: center;
+        }
+        .pdf-fallback a {
+            padding: 10px 20px;
+            border-radius: 999px;
+            background: #ffffff;
+            color: #09090b;
+            font-weight: 600;
+            font-size: 0.9rem;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+    <object class="pdf-viewer" data="resume/Shreedhar_Resume.pdf" type="application/pdf" aria-label="Shreedhar K B Resume">
+        <div class="pdf-fallback">
+            <p>Unable to render the PDF inline in this browser.</p>
+            <a href="resume/Shreedhar_Resume.pdf" download="Shreedhar_Resume.pdf">Open Resume PDF</a>
+        </div>
+    </object>
+    <script>
+        document.addEventListener("keydown", (event) => {
+            if ((event.ctrlKey || event.metaKey) && event.key.toLowerCase() === "s") {
+                event.preventDefault();
+                const link = document.createElement("a");
+                link.href = "resume/Shreedhar_Resume.pdf";
+                link.download = "Shreedhar_Resume.pdf";
+                document.body.append(link);
+                link.click();
+                link.remove();
+            }
+        });
+    </script>
+</body>
+</html>
